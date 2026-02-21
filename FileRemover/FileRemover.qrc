@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/FileRemover">
+        <file>FileRemover.png</file>
+        <file>FileRemover256x256.ico</file>
+    </qresource>
+</RCC>
